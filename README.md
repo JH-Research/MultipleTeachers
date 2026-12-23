@@ -4,5 +4,5 @@ This repository is the official implementation of **Power of Cooperative Supervi
 Our code and paper will be opened at this repository.
 
 # Dataset
-Our dataset will be opened at **[[Dataset](https://autonomystudio.net/benchmark)]**.
+Our dataset is opened at **[[Dataset](https://autonomystudio.net/benchmark)]**.
 
